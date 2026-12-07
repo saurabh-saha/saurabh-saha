@@ -29,10 +29,11 @@
     </td>
     <td width="50%" valign="top">
       <h3>🥗 <a href="https://github.com/saurabh-saha/nutricheck">NutriCheck</a></h3>
-      Mobile-first nutrition tracker: type a dish or snap up to 3 photos of your plate and get
-      calories and macros in seconds. Recents, favourites, meal slots, daily goal ring and email reminders.
+      Food, workouts and habits in one place: type a dish or snap up to 3 photos of your plate for
+      calories and macros, plan gym sessions, track water and meditation. Comes with 120+ public
+      <a href="https://nutrichecks.netlify.app/calories">calories in Indian foods</a> pages, email reminders and installs on your phone.
       <br/><br/>
-      <code>React</code> <code>Gemini</code> <code>Netlify Functions</code> <code>Firebase</code>
+      <code>React</code> <code>Gemini</code> <code>Netlify Functions</code> <code>Firebase</code> <code>PWA</code>
       <br/><br/>
       <a href="https://nutrichecks.netlify.app"><b>▶ Live demo</b></a>
     </td>
